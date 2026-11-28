@@ -92,7 +92,7 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 | 11-25 | **Every** | Productivity | Series A | $17.5M | IA Ventures |
 | 11-26 | **Green Aero** | Defense | Series A | $14M | Crane Venture Partners |
 | 11-26 | **XEBO.ai** | Enterprise | Series A | $10.5M | Emirates Growth Fund |
-| 11-25 | **Mechademy** | Manufacturing | Series A | $9.5M | Silverton Partners |
+| 11-26 | **nextesy** | Enterprise | Seed | $10.4M | Swisscom Ventures |
 <!-- FUNDING:END -->
 
 <sub>→ full stream at [svtr.ai/stream](https://svtr.ai/stream?lang=en)</sub>
@@ -170,6 +170,6 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>last sync: 2026-11-27 23:46 UTC</sub>
+<sub>last sync: 2026-11-28 22:15 UTC</sub>
 <!-- UPDATED:END -->
 </p>
