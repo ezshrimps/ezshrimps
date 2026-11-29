@@ -170,6 +170,6 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>last sync: 2026-11-28 22:15 UTC</sub>
+<sub>last sync: 2026-11-29 22:18 UTC</sub>
 <!-- UPDATED:END -->
 </p>
