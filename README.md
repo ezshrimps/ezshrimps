@@ -88,11 +88,11 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 11-26 | **Finnable** | Fintech | Series C | $43.8M | Bharat Value Fund |
-| 11-25 | **Every** | Productivity | Series A | $17.5M | IA Ventures |
-| 11-26 | **Green Aero** | Defense | Series A | $14M | Crane Venture Partners |
-| 11-26 | **XEBO.ai** | Enterprise | Series A | $10.5M | Emirates Growth Fund |
-| 11-26 | **nextesy** | Enterprise | Seed | $10.4M | Swisscom Ventures |
+| 11-30 | **Nuvacore** | Compute | Series A | $200M | Coatue |
+| 11-30 | **Riverlane** | Compute | Series D+ | $140M | Planet First Partners |
+| 11-30 | **奇算光启** | Compute | Angel | $69.4M | — |
+| 11-30 | **New Lantern** | Life Sciences | Series B | $55M | Bessemer Venture Partners |
+| 11-30 | **Ripik.ai** | Manufacturing | Series B | $14M | Gaja Capital |
 <!-- FUNDING:END -->
 
 <sub>→ full stream at [svtr.ai/stream](https://svtr.ai/stream?lang=en)</sub>
@@ -170,6 +170,6 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>last sync: 2026-11-29 22:18 UTC</sub>
+<sub>last sync: 2026-12-01 06:14 UTC</sub>
 <!-- UPDATED:END -->
 </p>
