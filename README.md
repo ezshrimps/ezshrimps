@@ -88,11 +88,11 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-01 | **Aries Global** | Enterprise | 债务/可转债 | $500M | General Catalyst |
-| 11-30 | **Nuvacore** | Compute | Series A | $200M | Coatue |
-| 12-01 | **Quandela** | Compute | Series C | $151M | — |
-| 12-01 | **MWM** | Social & Media | 股权+债务 | $150M | — |
-| 11-30 | **Riverlane** | Compute | Series D+ | $140M | Planet First Partners |
+| 12-02 | **Discovery Loop** | AI Agents | Seed | $1.2B | Radical Ventures + |
+| 12-02 | **Re-Leased** | PropTech | Series C | $120M | FTV Capital |
+| 12-02 | **Outset** | Enterprise | Series C | $80M | Scale Venture Partners |
+| 12-02 | **Ora** | AI Agents | Series A | $75M | 红杉资本（美国） + |
+| 12-02 | **Rangeview** | Manufacturing | Series A | $43M | 红杉资本（美国） |
 <!-- FUNDING:END -->
 
 <sub>→ full stream at [svtr.ai/stream](https://svtr.ai/stream?lang=en)</sub>
@@ -170,6 +170,6 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>last sync: 2026-12-02 13:19 UTC</sub>
+<sub>last sync: 2026-12-03 17:34 UTC</sub>
 <!-- UPDATED:END -->
 </p>
