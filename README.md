@@ -88,11 +88,11 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-02 | **Discovery Loop** | AI Agents | Seed | $1.2B | Radical Ventures + |
-| 12-02 | **Re-Leased** | PropTech | Series C | $120M | FTV Capital |
-| 12-02 | **Outset** | Enterprise | Series C | $80M | Scale Venture Partners |
-| 12-02 | **Ora** | AI Agents | Series A | $75M | 红杉资本（美国） + |
-| 12-02 | **Rangeview** | Manufacturing | Series A | $43M | 红杉资本（美国） |
+| 12-03 | **Baseten** | Training & Inference | Series D+ | $3B | Altimeter Capital + |
+| 12-03 | **Aikido Security** | Security | Series C | $370M | PSG Equity |
+| 12-03 | **Panthalassa** | Compute | — | $250M | Resilience Reserve + |
+| 12-03 | **Antidote Health** | Fintech | 股权+债务 | $200M | Flint Capital |
+| 12-03 | **Method Security** | Security | Series B | $140M | Thrive Capital |
 <!-- FUNDING:END -->
 
 <sub>→ full stream at [svtr.ai/stream](https://svtr.ai/stream?lang=en)</sub>
@@ -170,6 +170,6 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>last sync: 2026-12-03 17:34 UTC</sub>
+<sub>last sync: 2026-12-04 22:48 UTC</sub>
 <!-- UPDATED:END -->
 </p>
