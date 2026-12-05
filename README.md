@@ -155,11 +155,11 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 <br>
 
 <!-- ACTIVITY:START -->
+- `2026-12-05` [osvcut](https://github.com/ezshrimps/osvcut)
 - `2026-11-19` [vlog-edit-skill](https://github.com/ezshrimps/vlog-edit-skill)
 - `2026-11-17` [claude-usage-skill](https://github.com/ezshrimps/claude-usage-skill)
 - `2026-11-12` [embervow](https://github.com/ezshrimps/embervow)
 - `2026-11-12` [wenjian-rhythm](https://github.com/ezshrimps/wenjian-rhythm)
-- `2026-11-11` [osvcut](https://github.com/ezshrimps/osvcut)
 <!-- ACTIVITY:END -->
 
 </details>
@@ -170,6 +170,6 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>last sync: 2026-12-04 22:48 UTC</sub>
+<sub>last sync: 2026-12-05 22:30 UTC</sub>
 <!-- UPDATED:END -->
 </p>
