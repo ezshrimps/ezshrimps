@@ -88,11 +88,11 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
+| 12-03 | **Cognition** | Developer Tools | Undisclosed | $3B | Founders Fund + |
 | 12-03 | **Baseten** | Training & Inference | Series D+ | $3B | Altimeter Capital + |
 | 12-03 | **Aikido Security** | Security | Series C | $370M | PSG Equity |
 | 12-03 | **Panthalassa** | Compute | — | $250M | Resilience Reserve + |
 | 12-03 | **Antidote Health** | Fintech | 股权+债务 | $200M | Flint Capital |
-| 12-03 | **Method Security** | Security | Series B | $140M | Thrive Capital |
 <!-- FUNDING:END -->
 
 <sub>→ full stream at [svtr.ai/stream](https://svtr.ai/stream?lang=en)</sub>
@@ -154,7 +154,7 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 - `2026-11-19` [vlog-edit-skill](https://github.com/ezshrimps/vlog-edit-skill)
 - `2026-11-17` [claude-usage-skill](https://github.com/ezshrimps/claude-usage-skill)
 - `2026-11-12` [embervow](https://github.com/ezshrimps/embervow)
-- `2026-11-12` [wenjian-rhythm](https://github.com/ezshrimps/wenjian-rhythm)
+- `2026-11-09` [izzy-daily](https://github.com/ezshrimps/izzy-daily)
 <!-- ACTIVITY:END -->
 
 </details>
@@ -165,6 +165,6 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>last sync: 2026-12-05 22:30 UTC</sub>
+<sub>last sync: 2026-12-06 22:06 UTC</sub>
 <!-- UPDATED:END -->
 </p>
