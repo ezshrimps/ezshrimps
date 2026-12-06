@@ -1,13 +1,11 @@
 """Refresh the auto-generated sections of README.md.
 
 - FUNDING: the 5 largest USD rounds of the last 7 days, from SVTR's public MCP server
-- ACTIVITY: my 5 most recently pushed public repos
 """
 import json
 import os
 import re
 import urllib.request
-from datetime import datetime, timezone
 
 USER = "ezshrimps"
 README = os.path.join(os.path.dirname(__file__), "..", "README.md")
@@ -87,15 +85,6 @@ def funding_table():
     return "\n".join(rows)
 
 
-def activity_list():
-    headers = {"Accept": "application/vnd.github+json"}
-    if os.environ.get("GITHUB_TOKEN"):
-        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
-    repos = json.loads(http(f"https://api.github.com/users/{USER}/repos?sort=pushed&per_page=30", headers=headers))
-    repos = [r for r in repos if not r["fork"] and r["name"] != USER][:5]
-    return "\n".join(f"- `{r['pushed_at'][:10]}` [{r['name']}]({r['html_url']})" for r in repos)
-
-
 def replace(readme, tag, content):
     return re.sub(rf"(<!-- {tag}:START -->).*?(<!-- {tag}:END -->)",
                   lambda m: f"{m.group(1)}\n{content}\n{m.group(2)}", readme, flags=re.S)
@@ -105,7 +94,5 @@ if __name__ == "__main__":
     with open(README, encoding="utf-8") as f:
         readme = f.read()
     readme = replace(readme, "FUNDING", funding_table())
-    readme = replace(readme, "ACTIVITY", activity_list())
-    readme = replace(readme, "UPDATED", f"<sub>last sync: {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC</sub>")
     with open(README, "w", encoding="utf-8") as f:
         f.write(readme)
