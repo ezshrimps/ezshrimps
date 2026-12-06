@@ -46,7 +46,7 @@ A stuck problem in, the inventive principles worth trying out.
 </tr>
 </table>
 
-Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/332), a [three.js boss fight](https://github.com/ezshrimps/embervow), and the [Claude Code skill](https://github.com/ezshrimps/claude-usage-skill) behind the heatmap below.
+Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/332), and the [Claude Code skill](https://github.com/ezshrimps/claude-usage-skill) behind the heatmap below.
 
 <details>
 <summary>This week's biggest AI rounds, refreshed daily from my work at SVTR</summary>
