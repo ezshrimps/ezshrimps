@@ -141,14 +141,9 @@ git clone https://github.com/ezshrimps/<skill-repo> ~/.claude/skills/<name>
 |---|---|---|
 | 📱 | **SVTR-MiniProgram** 🔒 | SVTR AI 创投库的微信小程序，按公司、赛道、机构、人物、毕业学校查数据 · SVTR's venture database as a WeChat mini-program |
 | 📒 | [**attention-is-all-i-read**](https://github.com/ezshrimps/attention-is-all-i-read) | 我的研究日志和方法论 · My research log and methods |
-| 🍎 | [**Shrimp-Accounting**](https://github.com/ezshrimps/Shrimp-Accounting) | 记录每日收支的 iOS App · An iOS app for daily finances |
 | 🌐 | [**Personal-Website**](https://github.com/ezshrimps/Personal-Website) | [ezshrimps.com](https://ezshrimps.com)：编程、摄影、音游和匹克球 · Code, photography, rhythm games and pickleball |
-| 🧩 | [**huggingface-based-AI-generate-similar-icon**](https://github.com/ezshrimps/huggingface-based-AI-generate-similar-icon) | 用 Hugging Face 模型生成风格相近的图标 · Generate look-alike icons with Hugging Face models |
-| 🖼️ | [**Artwork-from-CS116**](https://github.com/ezshrimps/Artwork-from-CS116) | 用 CS116 学到的视觉技术做出来的"人造照片" · Synthetic photos made with CS116 vision techniques |
-| 🧪 | [**CS117_final_project**](https://github.com/ezshrimps/CS117_final_project) | UCI CS117 课程期末项目 · Course final project |
-| 🏓 | [**PickleBallScoringRules**](https://github.com/ezshrimps/PickleBallScoringRules) | 匹克球计分规则，太好玩了！ · Pickleball is toooo funnnnn |
 
-**🤝 开源贡献 · Contributions**：给 [RealtimeTTS](https://github.com/ezshrimps/RealtimeTTS) 修了 `text_to_stream.py` 的一个 bug；在 [iDesignGPT](https://github.com/ezshrimps/VisualiDesignGPT) 的框架下加了一个可视化模块。
+**🤝 开源贡献 · Contributions**：给 [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) 提交并合并了 [PR #332](https://github.com/KoljaB/RealtimeTTS/pull/332)，修复 `text_to_stream.py` 中合成完成提示不受 `log_synthesized_text` 开关控制的问题；在 [iDesignGPT](https://github.com/ezshrimps/VisualiDesignGPT) 的框架下加了一个可视化模块。
 
 <details>
 <summary><b>🕒 最近在写 · Recently pushed</b></summary>
