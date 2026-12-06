@@ -442,13 +442,22 @@
    "sessions": 12
   },
   "2026-12-04": {
-   "tot": 82732771,
-   "out": 273119,
-   "inp": 968,
-   "cr": 80178222,
-   "cw": 2280462,
-   "req": 436,
+   "tot": 85648387,
+   "out": 289713,
+   "inp": 1006,
+   "cr": 83040953,
+   "cw": 2316715,
+   "req": 450,
    "sessions": 15
+  },
+  "2026-12-05": {
+   "tot": 24541225,
+   "out": 82140,
+   "inp": 362,
+   "cr": 23023741,
+   "cw": 1434982,
+   "req": 166,
+   "sessions": 11
   }
  },
  "note": "Daily Claude Code token totals from local session logs (no content, no cost). Updated by claude-usage-skill."
