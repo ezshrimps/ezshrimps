@@ -26,7 +26,15 @@ SECTORS = {
 STAGES = {
     "天使轮": "Angel", "种子轮": "Seed", "A轮": "Series A", "B轮": "Series B", "C轮": "Series C",
     "D轮及以后": "Series D+", "Pre-IPO轮": "Pre-IPO", "战略投资": "Strategic", "未披露": "Undisclosed",
+    "股权+债务": "Equity + Debt", "债务融资": "Debt", "并购": "M&A", "IPO": "IPO",
 }
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uff00-\uffef]")
+
+
+def en(text, table=None):
+    """Map a field to English; anything still in Chinese becomes an em dash so the README stays English-only."""
+    text = (table or {}).get(text, text)
+    return "—" if CJK.search(text) else text
 
 
 def http(url, body=None, headers=None):
@@ -65,11 +73,11 @@ def funding_table():
         lead = next((p.split(": ", 1)[1] for p in parts if p.startswith("lead: ")), "—")
         deals.append({
             "date": parts[0][5:],
-            "name": parts[1].strip("*"),
-            "sector": SECTORS.get(parts[2], parts[2]),
-            "stage": STAGES.get(parts[3], parts[3]) if parts[3] != amount else "—",
+            "name": en(parts[1].strip("*")),
+            "sector": en(parts[2], SECTORS),
+            "stage": en(parts[3], STAGES) if parts[3] != amount else "—",
             "amount": amount,
-            "lead": lead.split("、")[0] + (" +" if "、" in lead else ""),
+            "lead": en(lead.split("、")[0]) + (" +" if "、" in lead else ""),
         })
     deals.sort(key=lambda d: usd(d["amount"]), reverse=True)
 
