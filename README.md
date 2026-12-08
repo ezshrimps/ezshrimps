@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-03 | **Cognition** | Developer Tools | Undisclosed | $3B | Founders Fund + |
-| 12-03 | **Baseten** | Training & Inference | Series D+ | $3B | Altimeter Capital + |
-| 12-03 | **Aikido Security** | Security | Series C | $370M | PSG Equity |
+| 12-07 | **—** | Vertical Industry | Series A | $10B | Coatue |
 | 12-03 | **Panthalassa** | Compute | — | $250M | Resilience Reserve + |
-| 12-03 | **Antidote Health** | Fintech | Equity + Debt | $200M | Flint Capital |
+| 12-03 | **Method Security** | Security | Series B | $140M | Thrive Capital |
+| 12-07 | **—** | Vertical Industry | Series A | $100M | — + |
+| 12-03 | **Pangram** | Security | Series A | $50M | Andreessen Horowitz |
 <!-- FUNDING:END -->
 
 </details>
