@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-07 | **—** | Vertical Industry | Series A | $10B | Coatue |
-| 12-03 | **Panthalassa** | Compute | — | $250M | Resilience Reserve + |
-| 12-03 | **Method Security** | Security | Series B | $140M | Thrive Capital |
+| 12-07 | **—** | Vertical Industry | Strategic | $10B | Coatue |
+| 12-08 | **Navi** | Fintech | Series B | $100M | Elevation Capital |
+| 12-08 | **slice** | Fintech | — | $100M | Goodwater Capital + |
+| 12-07 | **DatologyAI** | Data | Series B | $100M | Bain Capital Ventures + |
 | 12-07 | **—** | Vertical Industry | Series A | $100M | — + |
-| 12-03 | **Pangram** | Security | Series A | $50M | Andreessen Horowitz |
 <!-- FUNDING:END -->
 
 </details>
