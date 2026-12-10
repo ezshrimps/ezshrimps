@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-07 | **—** | Vertical Industry | Strategic | $10B | Coatue |
-| 12-08 | **Navi** | Fintech | Series B | $100M | Elevation Capital |
+| 12-08 | **Atom Computing** | Compute | Series D+ | $355M | U.S. Innovative Technology Fund |
+| 12-08 | **Brain Co.** | Vertical Industry | Series B | $150M | Kleiner Perkins |
+| 12-08 | **Epana** | Life Sciences | Series A | $118M | Dimension Capital + |
 | 12-08 | **slice** | Fintech | — | $100M | Goodwater Capital + |
-| 12-07 | **DatologyAI** | Data | Series B | $100M | Bain Capital Ventures + |
-| 12-07 | **—** | Vertical Industry | Series A | $100M | — + |
+| 12-08 | **Navi** | Fintech | Series B | $100M | Elevation Capital |
 <!-- FUNDING:END -->
 
 </details>
