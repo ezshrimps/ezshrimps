@@ -56,10 +56,10 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
 | 12-10 | **Rogo** | Fintech | Series D+ | $400M | Bessemer Venture Partners + |
+| 12-11 | **Karman Industries** | Compute | Series B | $320M | Interlagos Capital + |
 | 12-10 | **ZaiNar** | Data | Series A | $190M | IfMagic Ventures |
-| 12-10 | **Auterion** | Defense | Series C | $150M | Valor Equity Partners |
-| 12-10 | **Conduct** | Enterprise | Series B | $100M | Iconiq Capital |
-| 12-10 | **Runlayer** | Security | Series B | $90M | Iconiq Capital |
+| 12-10 | **—** | Compute | Series A | $66.7M | — |
+| 12-10 | **Tacit Labs** | Data | Series A | $48M | — + |
 <!-- FUNDING:END -->
 
 </details>
