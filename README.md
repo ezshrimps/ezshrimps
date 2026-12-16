@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-10 | **Rogo** | Fintech | Series D+ | $400M | Bessemer Venture Partners + |
-| 12-11 | **Karman Industries** | Compute | Series B | $320M | Interlagos Capital + |
-| 12-10 | **ZaiNar** | Data | Series A | $190M | IfMagic Ventures |
-| 12-10 | **Auterion** | Defense | Series C | $150M | Valor Equity Partners |
-| 12-10 | **Runlayer** | Security | Series B | $90M | Iconiq Capital |
+| 12-14 | **Clickhouse** | Data | Series D+ | $500M | — + |
+| 12-14 | **Antares** | Climate | Equity + Debt | $465M | Paradigm |
+| 12-15 | **Irregular** | Optimization & Evals | Series B | $200M | Greenoaks |
+| 12-14 | **Constl** | Interconnect | Undisclosed | $60M | 360 ONE Asset Management |
+| 12-15 | **Aurascape AI** | Security | Series B | $55M | Seligman Ventures + |
 <!-- FUNDING:END -->
 
 </details>
