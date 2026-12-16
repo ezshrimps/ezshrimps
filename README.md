@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-14 | **Clickhouse** | Data | Series D+ | $500M | — + |
-| 12-14 | **Antares** | Climate | Equity + Debt | $465M | Paradigm |
+| 12-16 | **Cyera** | Security | Series D+ | $1B | Cyberstarts |
+| 12-15 | **Halter** | Vertical Industry | Series D+ | $255M | Blackbird Ventures |
+| 12-15 | **Goodfire** | Optimization & Evals | Series C | $200M | — |
 | 12-15 | **Irregular** | Optimization & Evals | Series B | $200M | Greenoaks |
-| 12-14 | **Constl** | Interconnect | Undisclosed | $60M | 360 ONE Asset Management |
-| 12-15 | **Aurascape AI** | Security | Series B | $55M | Seligman Ventures + |
+| 12-15 | **Doppel** | Security | Series D+ | $150M | 9Yards Capital |
 <!-- FUNDING:END -->
 
 </details>
