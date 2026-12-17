@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
+| 12-16 | **Ramp** | Fintech | Series D+ | $3B | Coatue + |
 | 12-16 | **Cyera** | Security | Series D+ | $1B | Cyberstarts |
 | 12-15 | **Halter** | Vertical Industry | Series D+ | $255M | Blackbird Ventures |
-| 12-15 | **Goodfire** | Optimization & Evals | Series C | $200M | — |
 | 12-15 | **Irregular** | Optimization & Evals | Series B | $200M | Greenoaks |
-| 12-15 | **Doppel** | Security | Series D+ | $150M | 9Yards Capital |
+| 12-15 | **Aurascape AI** | Security | Series B | $55M | Seligman Ventures + |
 <!-- FUNDING:END -->
 
 </details>
