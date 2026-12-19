@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-16 | **Databricks** | Data | Strategic | $4B | TPG + |
 | 12-17 | **Crux** | Fintech | Series C | $100M | G2 Venture Partners + |
+| 12-17 | **LionsBot** | Robotics | Series B | $84.4M | — |
 | 12-17 | **Ellipsis Health** | Life Sciences | Series B | $70M | CVS Health Ventures + |
 | 12-17 | **ORCA Computing** | Compute | Series B | $40.9M | Quantonation + |
-| 12-18 | **Sugar.fit** | Life Sciences | Series B | $17M | Bertelsmann India Investments |
+| 12-17 | **Kira Learning** | Education | Series B | $35M | — + |
 <!-- FUNDING:END -->
 
 </details>
