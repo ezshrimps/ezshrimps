@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
+| 12-21 | **—** | Interconnect | Pre-IPO | $300M | — |
 | 12-21 | **Apkudo** | Mobility & Logistics | — | $105M | MUFG + |
 | 12-21 | **Island** | Security | — | $100M | — |
-| 12-17 | **Crux** | Fintech | Series C | $100M | G2 Venture Partners + |
-| 12-17 | **LionsBot** | Robotics | Series B | $84.4M | — |
-| 12-17 | **Ellipsis Health** | Life Sciences | Series B | $70M | CVS Health Ventures + |
+| 12-21 | **Plaud** | Hardware | Series A | $73M | — |
+| 12-21 | **—** | Robotics | IPO | $72M | — |
 <!-- FUNDING:END -->
 
 </details>
