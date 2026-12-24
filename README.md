@@ -55,11 +55,11 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
-| 12-21 | **—** | Interconnect | Pre-IPO | $300M | — |
+| 12-22 | **Mujin** | Manufacturing | Equity + Debt | $168M | — |
 | 12-21 | **Apkudo** | Mobility & Logistics | — | $105M | MUFG + |
 | 12-21 | **Island** | Security | — | $100M | — |
-| 12-21 | **Plaud** | Hardware | Series A | $73M | — |
-| 12-21 | **—** | Robotics | IPO | $72M | — |
+| 12-22 | **Traya** | Life Sciences | Series C | $54M | Verlinvest |
+| 12-22 | **—** | Vertical Models | Angel | $27.8M | — |
 <!-- FUNDING:END -->
 
 </details>
