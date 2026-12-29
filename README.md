@@ -55,11 +55,10 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 <!-- FUNDING:START -->
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
+| 12-29 | **—** | Robotics | Series A | $833M | — |
 | 12-25 | **—** | Interconnect | IPO | $401M | — |
-| 12-23 | **—** | Compute | Series C | $139M | — |
-| 12-24 | **—** | Compute | Series D+ | $69.4M | — |
 | 12-24 | **Elephantech** | Interconnect | Series D+ | $43.3M | Globis Capital Partners |
-| 12-24 | **—** | Security | Angel | $14.9M | — + |
+| 12-28 | **Unmannd** | Defense | Seed | $5M | Accel |
 <!-- FUNDING:END -->
 
 </details>
