@@ -59,7 +59,7 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 | 12-23 | **—** | Compute | Series C | $139M | — |
 | 12-24 | **—** | Compute | Series D+ | $69.4M | — |
 | 12-24 | **Elephantech** | Interconnect | Series D+ | $43.3M | Globis Capital Partners |
-| 12-23 | **Foundry Robotics** | Manufacturing | — | $40M | — |
+| 12-24 | **—** | Security | Angel | $14.9M | — + |
 <!-- FUNDING:END -->
 
 </details>
