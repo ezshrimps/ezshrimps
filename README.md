@@ -56,10 +56,9 @@ Also: a merged fix in [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS/pull/3
 | Date | Company | Sector | Round | Amount | Lead |
 |---|---|---|---|---:|---|
 | 12-29 | **—** | Robotics | Series A | $833M | — |
-| 12-29 | **—** | Compute | Strategic | $139M | — |
 | 12-31 | **—** | Vertical Models | Series A | $41.7M | — |
-| 12-29 | **—** | Vertical Industry | Series A | $35.9M | — |
-| 12-29 | **Kauel** | Manufacturing | Series B | $28M | A4X4 Investment Fund |
+| 12-31 | **—** | Life Sciences | Series B | $41.7M | — |
+| 12-31 | **—** | Compute | Strategic | $27.8M | — |
 <!-- FUNDING:END -->
 
 </details>
